@@ -5,7 +5,7 @@
 # Set variables
 IMAGE_NAME="portfolio-website"
 CONTAINER_NAME="portfolio-website"
-NETWORK_NAME="proxynet"
+NETWORK_NAME="backstage"
 
 
 
